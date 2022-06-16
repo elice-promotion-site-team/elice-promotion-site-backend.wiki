@@ -36,3 +36,81 @@
 <ul>
 </div>
 </details>
+
+<details>
+<summary>2022-06-17</summary>
+<div>김다윤
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+<div>박세령
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+<div>신윤수
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+<div>윤익
+<ul>
+<li>개발 현황: 방명록 기능 확인, error-handler 작성, POSTMAN API 작성</li> 
+<li>금일 계획: 로그인 기능 구현</li> 
+<li>기타: (윤수님) 방명록 branch pull request review 요청</li>
+<ul>
+</div>
+<div>이영민
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+</details>
+
+<details>
+<summary>2022-06-21</summary>
+<div>김다윤
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+<div>박세령
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+<div>신윤수
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+<div>윤익
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+<div>이영민
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+</details>
