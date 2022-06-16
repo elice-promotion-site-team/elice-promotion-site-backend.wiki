@@ -3,6 +3,6 @@
 <div>김다윤 :</div>
 <div>박세령 :</div>
 <div>신윤수 :</div>
-<div>윤익 :</div>
+<div>윤익 : 개발 현황 - 방명록 기능 완성, 금일 계획 - 방명록 기능 확인, 로그인 기능 기타 - 윤수님이 말씀해주신 Object type 관련 파일 추가</div>
 <div>이영민 :</div>
 </details>
