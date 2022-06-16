@@ -32,7 +32,7 @@
 <ul>
 <li>개발 현황: </li> 
 <li>금일 계획: </li> 
-<li>로그인 기능 기타: </li>
+<li>기타: </li>
 <ul>
 </div>
 </details>
