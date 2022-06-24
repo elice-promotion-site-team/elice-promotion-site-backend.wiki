@@ -155,6 +155,45 @@
 </details>
 
 <details>
+<summary>2022-06-28</summary>
+<div>김다윤
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+<div>박세령
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+<div>신윤수
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+<div>윤익
+<ul>
+<li>개발 현황:</li> 
+<li>금일 계획:</li> 
+<li>기타: </li>
+<ul>
+</div>
+<div>이영민
+<ul>
+<li>개발 현황: </li> 
+<li>금일 계획: </li> 
+<li>기타: </li>
+<ul>
+</div>
+</details>
+
+<details>
 <summary>2022-06-24</summary>
 <div>김다윤
 <ul>
