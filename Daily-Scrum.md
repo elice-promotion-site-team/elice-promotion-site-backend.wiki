@@ -155,7 +155,7 @@
 </details>
 
 <details>
-<summary>2022-06-28</summary>
+<summary>2022-06-24</summary>
 <div>김다윤
 <ul>
 <li>개발 현황: </li> 
@@ -194,7 +194,7 @@
 </details>
 
 <details>
-<summary>2022-06-24</summary>
+<summary>2022-06-28</summary>
 <div>김다윤
 <ul>
 <li>개발 현황: </li> 
