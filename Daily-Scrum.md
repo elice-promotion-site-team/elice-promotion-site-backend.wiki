@@ -181,7 +181,7 @@
 <ul>
 <li>개발 현황: login-required 작업 완료</li> 
 <li>금일 계획: endpoint 수정/리팩토링</li> 
-<li>(세령님)기타: login-required 프론트엔드 처리 문의</li>
+<li>기타: (세령님)login-required 프론트엔드 처리 문의</li>
 <ul>
 </div>
 <div>이영민
