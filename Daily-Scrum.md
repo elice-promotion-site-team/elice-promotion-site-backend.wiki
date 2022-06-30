@@ -261,8 +261,8 @@
 </div>
 <div>윤익
 <ul>
-<li>개발 현황:</li> 
-<li>금일 계획:</li> 
+<li>개발 현황: 퀴즈 페이지 DB 작업</li> 
+<li>금일 계획: Heroku 배포</li> 
 <li>기타: </li>
 <ul>
 </div>
